@@ -1,0 +1,7 @@
+{
+  "name": "Live Transcriber",
+  "description": "A real-time transcription application that uses your microphone to convert speech into text live on your screen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
